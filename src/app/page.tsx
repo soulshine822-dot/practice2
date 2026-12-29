@@ -22,15 +22,14 @@ export default function Home() {
         <div className="relative mx-auto grid max-w-6xl gap-4 px-6 pb-16 pt-12 md:grid-cols-3">
           {/* 主標題 */}
           <div className="animate-fade-up rounded-3xl bg-white p-8 shadow-sm ring-1 ring-line md:col-span-2 md:row-span-2 md:p-12">
-            <p className="w-fit rounded-full bg-accent-soft px-3 py-1 text-xs font-semibold text-accent">2025.12 — 2026.12</p>
-            <h1 className="mt-6 text-5xl font-black leading-[1.05] tracking-tight sm:text-7xl">
-              近一年
+            <h1 className="text-5xl font-black leading-[1.05] tracking-tight sm:text-7xl">
+              近期
               <br />
               人氣女優
               <span className="text-accent"> {stars.length} </span>選
             </h1>
             <p className="mt-6 max-w-lg leading-relaxed text-muted">
-              整理近一年（2025/12–2026/12）受到關注的 {stars.length} 位女優，附上基本資料與公開授權照片。
+              整理近期受到關注的 {stars.length} 位女優，附上基本資料與公開授權照片。
             </p>
             <a
               href="#list"

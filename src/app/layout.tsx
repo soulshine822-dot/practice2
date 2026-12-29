@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "近一年人氣日本女優 10 選",
-  description: "介紹近一年（2025/12–2026/12）受到關注的 10 位日本女優，附公開授權照片與資料來源。",
+  title: "近期人氣日本女優 10 選",
+  description: "介紹近期受到關注的 10 位日本女優，附公開授權照片與資料來源。",
   robots: { index: false },
 };
 
