@@ -2,6 +2,8 @@
 
 以公開資料整理近一年（2025/12–2026/12）受到關注的 10 位日本女優，是一個 Next.js 練習專案。
 
+**網站網址：** <https://soulshine822-dot.github.io/practice2/>
+
 > **18+**：本站介紹成人影片產業的相關人物，僅適合成年人瀏覽。內容只有文字介紹與公開活動照片，不含成人影像或購買連結。
 
 ## 功能
@@ -42,3 +44,9 @@ npm run dev
 | `npm run build` | 建立正式版本 |
 | `npm run start` | 啟動正式版本（需先執行 build） |
 | `npm run lint` | 檢查程式碼 |
+
+## 部署
+
+網站放在 GitHub Pages。推送到 `main` 後，GitHub Actions 會自動檢查、建置並更新網站，設定檔是 `.github/workflows/deploy-pages.yml`。
+
+部署時會設定 `GITHUB_PAGES=true`，讓 Next.js 匯出靜態網站並加上 `/practice2` 子路徑；本機開發不受影響。如果 repo 改名，要一併修改 `next.config.ts` 裡的 `basePath`。
