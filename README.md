@@ -21,41 +21,24 @@ Next.js 16（App Router）、React 19、TypeScript、Tailwind CSS 4
 - 基本資料與經歷整理自日文維基百科（2026 年 12 月查閱）
 - 人物照片來自 Wikimedia Commons，採創用 CC 授權；作者與授權標示於網站上的照片下方，完整紀錄在 `src/data/photos.json` 和 `src/data/gallery.json`
 
----
+## 安裝與啟動
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
-## Getting Started
-
-First, run the development server:
+需要 [Node.js](https://nodejs.org/)（版本 `>=20.9.0`）。
 
 ```bash
+git clone https://github.com/soulshine822-dot/practice2.git
+cd practice2
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+啟動後用瀏覽器開啟 [http://localhost:3000](http://localhost:3000)。修改 `src` 裡的檔案後，頁面會自動更新。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 常用指令
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| 指令 | 用途 |
+| --- | --- |
+| `npm run dev` | 啟動開發伺服器 |
+| `npm run build` | 建立正式版本 |
+| `npm run start` | 啟動正式版本（需先執行 build） |
+| `npm run lint` | 檢查程式碼 |
